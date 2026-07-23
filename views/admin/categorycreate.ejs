@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title>Admin - Dashboard</title>
+
+    <%- include('../common/head') %>
+
+</head>
+
+<body class="bg-gradient-primary">
+
+    <div class="container">
+
+        <div class="card o-hidden border-0 shadow-lg my-5">
+            <div class="card-body p-0">
+                <!-- Nested Row within Card Body -->
+                <div class="row">
+                    <div class="col-lg-5 d-none d-lg-block bg-register-image"></div>
+                    <div class="col-lg-7">
+                        <div class="p-5">
+                            <div class="text-center">
+                                <h1 class="h4 text-gray-900 mb-4">Create Category!</h1>
+                            </div>
+                            <form class="user" action="/category/create" method="post" enctype="multipart/form-data">
+                            <!-- <form class="user" action="/category/create" method="post"> -->
+                                <div class="form-group">
+
+                                    <input type="text" class="form-control form-control-user" id="exampleFirstName"
+                                        name="categoryName" placeholder="Enter Category Name">
+
+                                </div>
+                                                               
+                                <div class="form-group">
+                                    <input type="file" class="form-control form-control-user" id="image" name="image"
+                                        placeholder="Category image">
+                                </div>
+                                <div class="form-group">
+
+                                    <label>Category Status</label><br>
+
+                                    <input type="radio" name="isStatus" value="true" checked> Active
+                                    &nbsp;&nbsp;&nbsp;
+
+                                    <input type="radio" name="isStatus" value="false"> Inactive
+
+                                </div>
+
+                                <button type="submit" class="btn btn-primary btn-user btn-block">
+                                    Add Category
+                                </button>
+                                <hr>
+
+                            </form>
+                            <!-- <hr> -->
+                            <a href="/admin/dashboard">
+                                <button type="submit" class="btn btn-user btn-block text-light" style="border-radius: 30px; background-color: rgb(7, 153, 16);">
+                                Back to Dashboard
+                            </button>
+                            </a>
+                            
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <%- include('../common/script') %>
+
+</body>
+
+</html>
